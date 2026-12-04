@@ -1,0 +1,15 @@
+{
+  "name": "pierre-software-requirements-agent",
+  "version": "1.0.0",
+  "description": "Pierre (Pi): requirements engineering assistant for business analysts, product owners and product managers. Elicits and drafts the Business Requirements Document and the Functional Specification Document, with the diagrams each section calls for, against the organisation's own practice. Templates, writing rules and destinations are supplied per deployment.",
+  "license": "MIT",
+  "keywords": [
+    "requirements engineering",
+    "brd",
+    "fsd",
+    "iso/iec/ieee 29148",
+    "uml",
+    "bpmn",
+    "specification driven development"
+  ]
+}
