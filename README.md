@@ -38,6 +38,18 @@ The one practice item inside the package is a **fallback copy of PDL's requireme
 | Organisational practice | The organisation's store | Requirements practice reference, writing rules, rendered templates, glossary, the two ledgers |
 | Project context | The project | `domain_config.md`, `stakeholders.md`, `known_patterns.md`, `open_decisions.md` |
 
+## Install
+
+Claude Code:
+
+```
+/plugin install pierre-software-requirements-agent --marketplace Princeton-Digital-Laboratory/pierre-software-requirements-agent
+```
+
+Claude (chat and Cowork), for a whole Team or Enterprise organisation: an Owner opens Organization settings > Plugins & skills, selects Add > Sync from GitHub, and enters `Princeton-Digital-Laboratory/pierre-software-requirements-agent`.
+
+Claude (Cowork), for yourself: on the Plugins page, select Add marketplace and enter `Princeton-Digital-Laboratory/pierre-software-requirements-agent`.
+
 ## Setting it up for a project
 
 Copy the files in `domain-contract/` into the project and fill them in. None has to exist before first use: Pierre creates any file that is missing, `domain_config.md` from this template with its defaults, and tells you he did.
