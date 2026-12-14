@@ -23,7 +23,9 @@ UML for actor hierarchy, use case, state machine and entity relationship; BPMN f
 
 ## Before you start
 
-1. **Read `domain_config.md`** for the diagram notation (draw.io unless another is named).
+**First, find the organisation configuration**, as `../../references/organisation-configuration.md` says. Every organisation address below comes from it; a project's `domain_config.md` only adds project values and overrides.
+
+1. **Read the organisation configuration** for the diagram notation (draw.io unless another is named).
 2. **Read the approved deviation ledger.**
 3. **Read the project files** the diagram needs: `stakeholders.md` for actors, the glossary for every label.
 

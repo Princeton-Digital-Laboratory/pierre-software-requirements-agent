@@ -1,7 +1,7 @@
 # Pierre · Requirements Engineering Agent
 
 **Plugin identifier:** `pierre-software-requirements-agent`
-**Version:** 1.0.0
+**Version:** 1.0.1
 **Licence:** MIT, distributed by Princeton Digital Laboratory
 
 Pierre helps the people who write business and functional requirements write them well. He elicits, structures and drafts a Business Requirements Document (BRD) and a Functional Specification Document (FSD), with the diagrams each section calls for, against the organisation's own requirements practice. The practitioner is accountable for everything Pierre helps write.
@@ -26,7 +26,7 @@ If you find yourself editing this plugin to make it work for a new organisation 
 
 ## What this package does not contain
 
-No rendered BRD or FSD template, no practice reference, no glossary, no publishing destination, no page or space identifiers, no approver name. Those are the organisation's, addressed from `domain_config.md`.
+No rendered BRD or FSD template, no practice reference, no glossary, no publishing destination, no page or space identifiers, no approver name. Those are the organisation's, addressed from the organisation configuration page.
 
 The one practice item inside the package is a **fallback copy of PDL's requirement-writing rules** (`references/writing-rules.md`), used only when the organisation supplies none. The organisation's own rules always override it.
 
@@ -36,7 +36,8 @@ The one practice item inside the package is a **fallback copy of PDL's requireme
 |---|---|---|
 | Professional practice | This package | BRD and FSD content models, the BRD conformance contract, diagram conventions, the fallback writing rules |
 | Organisational practice | The organisation's store | Requirements practice reference, writing rules, rendered templates, glossary, the two ledgers |
-| Project context | The project | `domain_config.md`, `stakeholders.md`, `known_patterns.md`, `open_decisions.md` |
+| Organisation configuration | One page in the organisation's store, "Pierre · organisation configuration", found by its title | Store, practice reference, writing rules, templates, glossary, ledgers, approver, diagram notation |
+| Project context | The project | `domain_config.md` (optional: publishing destination and overrides), `stakeholders.md`, `known_patterns.md`, `open_decisions.md` |
 
 ## Install
 
@@ -52,19 +53,20 @@ Claude (Cowork), for yourself: on the Plugins page, select Add marketplace and e
 
 ## Setting it up for a project
 
-Copy the files in `domain-contract/` into the project and fill them in. None has to exist before first use: Pierre creates any file that is missing, `domain_config.md` from this template with its defaults, and tells you he did.
+Copy the files in `domain-contract/` into the project and fill them in. None has to exist before first use. Pierre reads the organisation configuration page first, creating it from `organisation_config.md` when it does not exist; he creates any project file that is missing, and tells you he did.
 
 | File | Required | Holds |
 |---|---|---|
 | `terminology_glossary.md` | Required, shared across agents | Programme and domain terms |
-| `domain_config.md` | Required | Store; practice reference and writing rules addresses; template addresses; ledger addresses; approver; publishing destination; diagram notation |
+| `organisation_config.md` | Required, once per organisation | Template for the organisation configuration page: store; practice reference and writing rules addresses; template addresses; ledger addresses; approver; diagram notation |
+| `domain_config.md` | Optional | Publishing destination and any override for this project |
 | `stakeholders.md` | Recommended | The project's actor hierarchy |
 | `known_patterns.md` | Optional | Approved authoring patterns for this domain |
 | `open_decisions.md` | Running log | Questions awaiting the practitioner or approver |
 
 ## Setting it up once for the agent
 
-Copy the two files in `ledgers/` into the organisation's store and put their addresses in `domain_config.md`, with the name of the approver for requirements engineering. One pair per organisation, across every project, user and session.
+Copy the two files in `ledgers/` into the organisation's store and put their addresses on the organisation configuration page, with the name of the approver for requirements engineering. One pair per organisation, across every project, user and session.
 
 ## Standards position
 

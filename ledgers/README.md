@@ -1,6 +1,6 @@
 # Improvement ledgers
 
-These two files belong to the requirements engineering capability, not to any project. Copy both into the organisation's store once and put their addresses in `domain_config.md`.
+These two files belong to the requirements engineering capability, not to any project. Copy both into the organisation's store once and put their addresses on the organisation configuration page.
 
 | Ledger | Written by | Read by | Holds |
 |---|---|---|---|

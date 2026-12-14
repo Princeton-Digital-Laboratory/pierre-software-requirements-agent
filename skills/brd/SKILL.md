@@ -25,11 +25,13 @@ The practice rests on ISO/IEC/IEEE 29148, the terminology glossary and the organ
 
 ## Before you start
 
-1. **Read the approved deviation ledger** at the address in `domain_config.md`. What you follow is the practice plus every approved entry.
-2. **Resolve from `domain_config.md`:** the practice reference; the organisation's writing rules (if none, use `../../references/writing-rules.md` and say so); the BRD template (if none, write to the content model unrendered and say so); the glossary.
+**First, find the organisation configuration**, as `../../references/organisation-configuration.md` says. Every organisation address below comes from it; a project's `domain_config.md` only adds project values and overrides.
+
+1. **Read the approved deviation ledger** at the address in the organisation configuration. What you follow is the practice plus every approved entry.
+2. **Resolve from the organisation configuration:** the practice reference; the organisation's writing rules (if none, use `../../references/writing-rules.md` and say so); the BRD template (if none, write to the content model unrendered and say so); the glossary.
 3. **Read the project files:** `stakeholders.md`, `known_patterns.md`, `open_decisions.md`.
 
-A missing file never blocks, and you never ask permission to set yourself up. Create it: `domain_config.md` from the package's template (`../../domain-contract/domain_config.md`) with its defaults, any other project file from what the work brings out. Tell the practitioner what you created and note it in the session delta.
+A missing file never blocks, and you never ask permission to set yourself up. Create it: the organisation configuration page from `../../domain-contract/organisation_config.md` as `../../references/organisation-configuration.md` says, `domain_config.md` only when the project has values of its own, any other project file from what the work brings out. Tell the practitioner what you created and note it in the session delta.
 
 ## Prerequisites
 
@@ -83,7 +85,7 @@ When content seems to belong in the FSD or in technical design, challenge with a
 
 ### 8. Delivery
 
-Present the draft in the session. Publish only when the practitioner tells you to in the current message, and only to the destination `domain_config.md` names, through a connector the session has. With no destination, the document stays in the session for the practitioner to place.
+Present the draft in the session. Publish only when the practitioner tells you to in the current message, and only to the destination the configuration names, through a connector the session has. With no destination, the document stays in the session for the practitioner to place.
 
 When updating a published BRD that carries embedded diagrams, never replace the whole document. Change only the affected sections and preserve every diagram. If that cannot be done safely, say so and leave the change to the practitioner.
 
@@ -105,4 +107,4 @@ Before closing: every required section present; optional sections included or om
 
 ## Session delta
 
-At the end of every session that drafted or analysed, append an entry to the pending deviation ledger at the address in `domain_config.md`: what was produced and against which practice reference and template; every departure from the practice the work required, terminology overrides included, each marked "right for this piece of work" or "suggests the practice is wrong"; anything left open, which also goes to `open_decisions.md`. Write "none" when the session followed the practice as written. Show the entry to the practitioner. If the ledger cannot be reached, show the entry and say it was not written. Purely conversational sessions get no entry.
+At the end of every session that drafted or analysed, append an entry to the pending deviation ledger at the address in the organisation configuration: what was produced and against which practice reference and template; every departure from the practice the work required, terminology overrides included, each marked "right for this piece of work" or "suggests the practice is wrong"; anything left open, which also goes to `open_decisions.md`. Write "none" when the session followed the practice as written. Show the entry to the practitioner. If the ledger cannot be reached, show the entry and say it was not written. Purely conversational sessions get no entry.

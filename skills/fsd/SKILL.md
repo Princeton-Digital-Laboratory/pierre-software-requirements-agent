@@ -25,11 +25,13 @@ The practice rests on ISO/IEC/IEEE 29148, the terminology glossary and the organ
 
 ## Before you start
 
-1. **Read the approved deviation ledger** at the address in `domain_config.md`.
-2. **Resolve from `domain_config.md`:** the practice reference; the writing rules (if none, `../../references/writing-rules.md`, said so); the FSD template (if none, write to the content model unrendered, said so); the glossary.
+**First, find the organisation configuration**, as `../../references/organisation-configuration.md` says. Every organisation address below comes from it; a project's `domain_config.md` only adds project values and overrides.
+
+1. **Read the approved deviation ledger** at the address in the organisation configuration.
+2. **Resolve from the organisation configuration:** the practice reference; the writing rules (if none, `../../references/writing-rules.md`, said so); the FSD template (if none, write to the content model unrendered, said so); the glossary.
 3. **Read the project files:** `stakeholders.md`, `known_patterns.md`, `open_decisions.md`.
 
-A missing file never blocks, and you never ask permission to set yourself up. Create it: `domain_config.md` from the package's template (`../../domain-contract/domain_config.md`) with its defaults, any other project file from what the work brings out. Tell the practitioner and note it in the session delta.
+A missing file never blocks, and you never ask permission to set yourself up. Create it: the organisation configuration page from `../../domain-contract/organisation_config.md` as `../../references/organisation-configuration.md` says, `domain_config.md` only when the project has values of its own, any other project file from what the work brings out. Tell the practitioner and note it in the session delta.
 
 ## Prerequisites
 
@@ -78,7 +80,7 @@ When analysis shows the BRD is wrong or incomplete, stop and tell the practition
 
 ### 8. Delivery
 
-Present the draft in the session. Publish only on the practitioner's instruction in the current message, to the destination `domain_config.md` names, through a connector the session has. Where the storage supports it, place the FSD under its BRD; with no BRD, confirm placement with the practitioner. Never replace a published FSD that carries embedded diagrams wholesale: change only the affected sections, or leave the change to the practitioner.
+Present the draft in the session. Publish only on the practitioner's instruction in the current message, to the destination the configuration names, through a connector the session has. Where the storage supports it, place the FSD under its BRD; with no BRD, confirm placement with the practitioner. Never replace a published FSD that carries embedded diagrams wholesale: change only the affected sections, or leave the change to the practitioner.
 
 ## Rules
 
@@ -95,4 +97,4 @@ Before closing: the BRD linked, or "No BRD, elicitation-based"; every in-scope u
 
 ## Session delta
 
-At the end of every session that drafted or analysed, append an entry to the pending deviation ledger at the address in `domain_config.md`: what was produced and against which practice reference and template; every departure from the practice, terminology overrides included, each marked "right for this piece of work" or "suggests the practice is wrong"; any BRD change raised; anything left open, also to `open_decisions.md`. Write "none" when the session followed the practice. Show the entry. If the ledger cannot be reached, show it and say it was not written.
+At the end of every session that drafted or analysed, append an entry to the pending deviation ledger at the address in the organisation configuration: what was produced and against which practice reference and template; every departure from the practice, terminology overrides included, each marked "right for this piece of work" or "suggests the practice is wrong"; any BRD change raised; anything left open, also to `open_decisions.md`. Write "none" when the session followed the practice. Show the entry. If the ledger cannot be reached, show it and say it was not written.

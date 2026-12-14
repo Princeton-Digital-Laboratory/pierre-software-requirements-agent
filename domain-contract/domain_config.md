@@ -1,44 +1,11 @@
-# Domain config · «organisation»
+# Domain config · Pierre
 
-Where things live. Pierre reads this to find his practice, his templates and his two improvement ledgers.
-
-## External storage
+Optional. Project values only. Every organisation value is on the page "Pierre · organisation configuration" in the store, found by its title; repeat a key here only to override it for this project.
 
 ```yaml
-external_storage: «confluence | git | sharepoint | drive | none»
-space: «»
+organisation_configuration: «»   # address of the organisation configuration page, when its title cannot be found
 ```
-
-## Practice
-
-```yaml
-practice_reference:   { address: "«»", version: "«»" }
-writing_rules:        { address: "«»" }   # absent: the packaged fallback is used
-terminology_glossary: { address: "«»" }
-```
-
-## Templates
-
-```yaml
-templates:
-  brd: { address: "«»", version: "«»" }
-  fsd: { address: "«»", version: "«»" }
-```
-
-## Improvement ledgers and approver
-
-```yaml
-ledgers:
-  pending:  "«»"
-  approved: "«»"
-approver: "«»"
-```
-
-Without these rows the agent cannot improve. Fill them before first use.
-
-## Overrides
 
 ```yaml
 publishing_destination: "«»"   # absent: the document is delivered in the session
-diagram_notation: drawio        # default
 ```
